@@ -4,16 +4,16 @@
     "url": "https://varitra.com",
     "icon": "https://icons.duckduckgo.com/ip3/varitra.com.ico",
     "slug": "varitra",
-    "status": "down",
+    "status": "up",
     "uptime": "99.82%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.27%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.29%",
-    "time": 3127,
-    "timeDay": 3763,
-    "timeWeek": 3285,
-    "timeMonth": 3024,
+    "time": 3121,
+    "timeDay": 3638,
+    "timeWeek": 3297,
+    "timeMonth": 3035,
     "timeYear": 3255,
     "dailyMinutesDown": {
       "2026-07-13": 21,
@@ -43,7 +43,7 @@
       "2026-10-04": 116,
       "2026-10-08": 23,
       "2026-10-29": 137,
-      "2026-12-09": 0
+      "2026-12-09": 11
     }
   },
   {
@@ -141,7 +141,7 @@
       "2026-02-08": 1440,
       "2026-02-07": 1440,
       "2026-02-06": 1440,
-      "2026-12-09": 137,
+      "2026-12-09": 147,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
